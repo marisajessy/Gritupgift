@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker</title>
+</head>
+<body>
+    <h1>Budget Tracker</h1>
+    <input type="text" id="title" placeholder="Title">
+    <input type="number" id="amount" placeholder="Amount">
+    <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+    </select>
+    <button id="addBtn">Add</button>
+        <h2><span id="balance">0</span> </h2>
+        <p id="incomeTotal">Income: 0 Kr</p>
+        <p id="expenseTotal">Expense: 0 Kr</p>
+        <ul id="transactions"></ul>
+    <script src="script.js"></script>
+</body>
+</html>
